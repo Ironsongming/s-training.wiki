@@ -8,7 +8,8 @@
 > userName `String` `required`     
 > age `int`   
 
-* return     
+* return   
+```json  
 {
 	"status": 1,
 	"ts": 1450871051856
