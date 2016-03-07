@@ -1,17 +1,13 @@
-- url  
- + /test/aaa/bbb/ccc/ddd  
+#### url  
+ - /test/aaa/bbb/ccc/ddd  
+   + ***finished*** 
+   + ***version:5***    
 
-- status  
- + finished  
+#### params      
+ - userName ***String*** ***required***     
+ - age ***int***   
 
-- version   
- + 5    
-
-- params      
- + userName `String` `required`     
- + age `int`   
-
-- return   
+#### return   
 ```json  
 {
 	"status": 1,
