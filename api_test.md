@@ -1,12 +1,12 @@
-* url
+* url  
 > /test/aaa/bbb/ccc/ddd  
-* version
+* version  
 > 5  
-* params  
+* params    
 > userName `String` `required`   
-> age `int`  
-* return  
+> age `int`   
+* return    
 {  
-    "status":1  
-}  
+> > "status":1     
+}   
 
