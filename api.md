@@ -8,4 +8,4 @@
 
 ####接口列表
 1. [测试接口](https://github.com/Ironsongming/s-training/wiki/api_test)
-2. [测试2接口](https://github.com/Ironsongming/s-training/wiki/api_test)
+2. [测试2接口](https://github.com/Ironsongming/s-training/wiki/api_test_2)
